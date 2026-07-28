@@ -322,13 +322,13 @@ jobs:
           sudo apt-get install -y libcjson1 valgrind
 
       - name: Restore x86_64 worker
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: precompile-x86_64-linux-gnu
           path: ${{ env.ELIXIR_MAKE_CACHE_DIR }}
 
       - name: Restore validation checksum
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: precompile-x86_64-linux-gnu-checksum
           path: .
@@ -372,19 +372,19 @@ jobs:
 
     steps:
       - name: Download macOS artefact
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: precompile-aarch64-apple-darwin
           path: precompiled
 
       - name: Download x86_64 Linux artefact
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: precompile-x86_64-linux-gnu
           path: precompiled
 
       - name: Download ARM64 Linux artefact
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: precompile-aarch64-linux-gnu
           path: precompiled
@@ -411,19 +411,19 @@ jobs:
           elixir-version: ${{ env.ELIXIR_VERSION }}
 
       - name: Download macOS checksum
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: precompile-aarch64-apple-darwin-checksum
           path: checksums/aarch64-apple-darwin
 
       - name: Download x86_64 Linux checksum
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: precompile-x86_64-linux-gnu-checksum
           path: checksums/x86_64-linux-gnu
 
       - name: Download ARM64 Linux checksum
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: precompile-aarch64-linux-gnu-checksum
           path: checksums/aarch64-linux-gnu
@@ -484,13 +484,13 @@ jobs:
         run: mix deps.get
 
       - name: Restore x86_64 worker
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: precompile-x86_64-linux-gnu
           path: ${{ env.ELIXIR_MAKE_CACHE_DIR }}
 
       - name: Restore checksum
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: checksum
           path: .
